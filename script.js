@@ -258,6 +258,7 @@ const movies = [
     genre: "Political Drama",
     rating: 5,
     poster: "images/posters/mr-smith-goes-to-washington.jpg",
+    watchSlug: "frank-capras-mr-smith-goes-to-washington",
     description:
       "An idealistic and inexperienced youth leader unexpectedly appointed to the United States Senate. Although initially naïve, his honesty and endurance give him the courage to confront political corruption."
   },
@@ -357,6 +358,7 @@ const movies = [
     genre: "Fantasy Drama",
     rating: 5,
     poster: "images/posters/its-a-wonderful-life.jpg",
+    watchSlug: "frank-capras-its-a-wonderful-life",
     description:
       "A generous and ambitious man who repeatedly sacrifices his dreams to help his family and Bedford Falls. Clarence eventually shows George how profoundly his life has affected everyone around him."
   },
@@ -434,6 +436,7 @@ const movies = [
     genre: "Fantasy Comedy",
     rating: 5,
     poster: "images/posters/harvey.jpg",
+    watchSlug: "harvey",
     description:
       "An unfailingly polite and gentle man whose closest friend is Harvey, an invisible six-foot-tall rabbit. Elwood’s kindness makes everyone question whether he is truly the person who needs to be changed."
   },
@@ -500,6 +503,7 @@ const movies = [
     genre: "Mystery Thriller",
     rating: 5,
     poster: "images/posters/rear-window.jpg",
+    watchSlug: "alfred-hitchcocks-rear-window",
     description:
       "An adventurous professional photographer confined to his apartment with a broken leg. Jeff watches his neighbors through the rear window and becomes convinced that one of them has committed murder."
   },
@@ -566,6 +570,7 @@ const movies = [
     genre: "Psychological Mystery Thriller",
     rating: 5,
     poster: "images/posters/vertigo.jpg",
+    watchSlug: "vertigo",
     description:
       "A retired San Francisco detective suffering from acrophobia. Scottie becomes dangerously obsessed with a mysterious woman and later attempts to transform another woman into the image of the person he lost."
   },
@@ -599,6 +604,7 @@ const movies = [
     genre: "Western",
     rating: 5,
     poster: "images/posters/the-man-who-shot-liberty-valance.jpg",
+    watchSlug: "the-man-who-shot-liberty-valance",
     description:
       "An idealistic young lawyer who believes education and law can civilize the West. His political career is built upon a heroic story about Liberty Valance that he knows is not completely true."
   }
@@ -773,6 +779,19 @@ function createMovieId(movie) {
     .replace(/[’']/g, "")
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/^-|-$/g, "");
+}
+
+function watchLinkMarkup(movie) {
+  if (!movie.watchSlug) return "";
+
+  return `
+    <a
+      href="https://www.justwatch.com/us/movie/${movie.watchSlug}"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Where to watch ${movie.title} (${movie.year}) in the U.S. on JustWatch (opens in a new tab)"
+    >Where to watch (U.S.)</a>
+  `;
 }
 
 function ratingMarkup(rating) {
@@ -1045,6 +1064,7 @@ function render() {
                 <p>
                   ${movieReviews[movie.title] || "Review coming soon."}
                 </p>
+                ${watchLinkMarkup(movie)}
               </div>
 
             </div>
@@ -1126,6 +1146,7 @@ function render() {
               <p>
                 ${movieReviews[movie.title] || "Review coming soon."}
               </p>
+              ${watchLinkMarkup(movie)}
             </div>
 
           </div>
