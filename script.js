@@ -407,6 +407,17 @@ const movies = [
       "A clever and observant former teacher whose intellectual arguments have influenced two former students. Rupert gradually suspects that they have committed murder and is horrified by what his ideas helped inspire."
   },
   {
+  year: 1948,
+  title: "You Gotta Stay Happy",
+  character: "Marvin Payne",
+  director: "H. C. Potter",
+  genre: "Romantic Comedy",
+  rating: 3.5,
+  poster: "images/posters/you-gotta-stay-happy.jpg",
+  description:
+    "A struggling cargo airline owner and pilot whose life becomes complicated when wealthy heiress Dee Dee Dillwood escapes her unhappy marriage and hides in his hotel room. Marvin reluctantly agrees to help her, leading to a chaotic cross-country journey filled with unexpected passengers, misunderstandings and a growing romance."
+},
+  {
     year: 1950,
     title: "Winchester ’73",
     character: "Lin McAdam",
@@ -701,6 +712,9 @@ const movieReviews = {
   "Rope":
     "Jimmy gives Rupert Cadell intelligence, confidence and authority before gradually revealing his horror at what his ideas have inspired. His final realization gives the character much more emotional weight than he initially seems to have.",
 
+"You Gotta Stay Happy":
+  "Jimmy gives Marvin Payne a charming, mature and thoughtful personality, balancing his familiar romantic-comedy humor with a more restrained performance than his prewar roles. His frustrated reactions provide some genuinely funny moments, while his natural chemistry with Joan Fontaine makes the developing romance enjoyable.",
+  
   "Broken Arrow":
     "Jimmy gives Tom Jeffords a calm, thoughtful dignity, creating a western hero who relies more on understanding and negotiation than revenge. His restrained performance fits the movie's more peaceful approach to the genre.",
 
