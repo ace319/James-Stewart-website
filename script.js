@@ -415,7 +415,7 @@ const movies = [
   rating: 3.5,
   poster: "images/posters/you-gotta-stay-happy.jpg",
   description:
-    "A struggling cargo airline owner and pilot whose life becomes complicated when wealthy heiress Dee Dee Dillwood escapes her unhappy marriage and hides in his hotel room. Marvin reluctantly agrees to help her, leading to a chaotic cross-country journey filled with unexpected passengers, misunderstandings and a growing romance."
+    "Marvin Payne is a pilot who runs a struggling cargo airline. When runaway heiress Dee Dee Dillwood hides in his hotel room, he reluctantly agrees to help her, setting off a chaotic cross-country trip and an unexpected romance."
 },
   {
     year: 1950,
@@ -713,7 +713,7 @@ const movieReviews = {
     "Jimmy gives Rupert Cadell intelligence, confidence and authority before gradually revealing his horror at what his ideas have inspired. His final realization gives the character much more emotional weight than he initially seems to have.",
 
 "You Gotta Stay Happy":
-  "Jimmy gives Marvin Payne a charming, mature and thoughtful personality, balancing his familiar romantic-comedy humor with a more restrained performance than his prewar roles. His frustrated reactions provide some genuinely funny moments, while his natural chemistry with Joan Fontaine makes the developing romance enjoyable.",
+  "Jimmy is more restrained here than in his prewar comedies, but he still gets laughs out of Marvin’s frustration. His easy chemistry with Joan Fontaine makes the romance feel natural.",
   
   "Broken Arrow":
     "Jimmy gives Tom Jeffords a calm, thoughtful dignity, creating a western hero who relies more on understanding and negotiation than revenge. His restrained performance fits the movie's more peaceful approach to the genre.",
