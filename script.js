@@ -418,6 +418,17 @@ const movies = [
     "Marvin Payne is a pilot who runs a struggling cargo airline. When runaway heiress Dee Dee Dillwood hides in his hotel room, he reluctantly agrees to help her, setting off a chaotic cross-country trip and an unexpected romance."
 },
   {
+  year: 1949,
+  title: "The Stratton Story",
+  character: "Monty Stratton",
+  director: "Sam Wood",
+  genre: "Biographical Sports Drama",
+  rating: 0,
+  poster: "images/posters/the-stratton-story.jpg",
+  description:
+    "A talented Texas baseball pitcher who rises to the major leagues with the Chicago White Sox. After a hunting accident results in the loss of his leg, Monty struggles with his future before finding the determination to return to professional baseball, supported by his devoted wife Ethel."
+},
+  {
     year: 1950,
     title: "Winchester ’73",
     character: "Lin McAdam",
@@ -724,6 +735,9 @@ const movieReviews = {
   "The Jackpot":
     "Jimmy is funny and relatable as Bill Lawrence, an ordinary family man whose supposed good fortune quickly becomes a nightmare. He handles the domestic comedy naturally, even if the role never pushes him very far.",
 
+"The Stratton Story":
+  "Jimmy gives Monty Stratton a warm, sincere and emotionally convincing personality, balancing his determination as a baseball player with the vulnerability he experiences after losing his leg. His touching chemistry with June Allyson makes Monty's recovery and eventual return to baseball especially satisfying.",
+  
   "Winchester ’73":
     "Jimmy introduces a much darker western persona as Lin McAdam, a decent man driven by anger, revenge and painful family history. His intensity gives the movie an edge that feels very different from his earlier heroes.",
 
